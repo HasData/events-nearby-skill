@@ -1,0 +1,109 @@
+{
+ "events": [
+  {
+   "pos": 1,
+   "id": "/g/11zgslrc6h",
+   "title": "A Drunk Christmas Carol",
+   "when": "Dec 28, 9:00 PM",
+   "start": "Mon, Dec 28",
+   "venue": "The Lion Theater in Chicago",
+   "place": [
+    "The Lion Theater in Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 2,
+   "id": "/g/11_08swzpw",
+   "title": "Wintrust Winter WonderFest",
+   "when": "Dec 28, 10:00 AM",
+   "start": "Mon, Dec 28",
+   "venue": "Navy Pier",
+   "place": [
+    "Navy Pier",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 3,
+   "id": "/g/11_1xvd4yz",
+   "title": "Best of the Second City",
+   "when": "Dec 28, 7:00 PM",
+   "start": "Mon, Dec 28",
+   "venue": "The Second City",
+   "place": [
+    "The Second City",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 4,
+   "id": "/g/11_0w9bzjf",
+   "title": "NYE Party 2026",
+   "when": "Dec 31, 9:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "Electric Shuffle Chicago",
+   "place": [
+    "Electric Shuffle Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 5,
+   "id": "/g/11p79_66vg",
+   "title": "VIP for 4 - NYE @ Raised!",
+   "when": "Dec 31, 9:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "RAISED | An Urban Rooftop Bar",
+   "place": [
+    "RAISED | An Urban Rooftop Bar",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 6,
+   "id": "/g/11p2tmrsz5",
+   "title": "Isaac with Flare, Hashtom",
+   "when": "Dec 31, 9:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "LOFT 22",
+   "place": [
+    "LOFT 22",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 7,
+   "id": "/g/11_08w29s1",
+   "title": "New Year's Eve at The Bassment",
+   "when": "Dec 31, 8:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "The Bassment - Chicago",
+   "place": [
+    "The Bassment - Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 8,
+   "id": "/g/11p2t_z7f_",
+   "title": "A NIGHT OF GOOD FORTUNE",
+   "when": "Dec 31, 7:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "Avli on The Park",
+   "place": [
+    "Avli on The Park",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  }
+ ],
+ "location": "60624, Chicago, IL"
+}

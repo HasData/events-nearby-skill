@@ -1,0 +1,19 @@
+{
+ "recorded_at": "2026-12-25T12:56:12Z",
+ "find": {
+  "city": "Chicago"
+ },
+ "week": {
+  "city": "Chicago"
+ },
+ "details": {
+  "event": "8"
+ },
+ "calendar": {
+  "events": [
+   "8",
+   "13",
+   "19"
+  ]
+ }
+}

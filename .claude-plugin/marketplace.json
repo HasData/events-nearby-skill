@@ -1,0 +1,17 @@
+{
+  "name": "hasdata-events-nearby",
+  "description": "Events Nearby by HasData: what's on in a city, from Google's events listings, for your agent.",
+  "owner": {
+    "name": "HasData",
+    "url": "https://hasdata.com"
+  },
+  "plugins": [
+    {
+      "name": "events-nearby",
+      "source": "./",
+      "description": "What's on in a city, in your agent: Google's events listings for today, the weekend or next week with dates and venues, one event's description, venue and ticket sellers, and a calendar file for the ones you pick, through HasData APIs. Nothing is bought or sent.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

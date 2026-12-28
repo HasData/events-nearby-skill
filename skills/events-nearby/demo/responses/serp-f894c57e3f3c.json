@@ -1,0 +1,96 @@
+{
+ "events": [
+  {
+   "pos": 1,
+   "id": "/g/11p32w1x1j",
+   "title": "Bubble Wonderland",
+   "when": "Dec 25, 6:00 PM",
+   "start": "Today",
+   "venue": "Copernicus Center",
+   "place": [
+    "Copernicus Center",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 2,
+   "id": "/g/11p380lxj0",
+   "title": "\"Nativity in Black\"",
+   "when": "Dec 25, 7:30 PM",
+   "start": "Today",
+   "venue": "ETA Creative Arts Foundation",
+   "place": [
+    "ETA Creative Arts Foundation",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 3,
+   "id": "/g/11zyg78ycf",
+   "title": "The Second City's: Pandemonium, Please Hold",
+   "when": "Dec 25, 10:00 PM",
+   "start": "Today",
+   "venue": "The Second City",
+   "place": [
+    "The Second City",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 4,
+   "id": "/g/11_0xhxw54",
+   "title": "Christmas Day Celebration",
+   "when": "Dec 25, 2:00 PM",
+   "start": "Today",
+   "venue": "Artango Bar & Steakhouse",
+   "place": [
+    "Artango Bar & Steakhouse",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 5,
+   "id": "/g/11p2dnyvn4",
+   "title": "Christmas",
+   "when": "Dec 25, 11:00 AM",
+   "start": "Today",
+   "venue": "O'Shaughnessy's Public House",
+   "place": [
+    "O'Shaughnessy's Public House",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 6,
+   "id": "/g/11_1zs3rm3",
+   "title": "Slay Belles",
+   "when": "Dec 25, 8:00 PM",
+   "start": "Today",
+   "venue": "Hamburger Mary's - Chicago",
+   "place": [
+    "Hamburger Mary's - Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 7,
+   "id": "/g/11_07n747b",
+   "title": "Candle Making at Color Cocktail Factory, Chicago",
+   "when": "Dec 25, 7:30 PM",
+   "start": "Today",
+   "venue": "Color Cocktail Factory Pottery, Date Nights & Art Classes in Chicago",
+   "place": [
+    "Color Cocktail Factory Pottery, Date Nights & Art Classes in Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  }
+ ],
+ "location": "Unknown"
+}

@@ -1,0 +1,33 @@
+{
+ "title": "Joffrey Ballet - The Nutcracker",
+ "description": "Buy Joffrey Ballet - The Nutcracker tickets at Lyric Opera House Chicago in Chicago, IL on 12/26/26 (Sat) at 7:00PM.",
+ "address": [
+  "20 N Wacker Dr",
+  "Chicago, IL 60606"
+ ],
+ "link": "https://www.axs.com/uk/events/1454235",
+ "venue": {
+  "name": "Lyric Opera of Chicago",
+  "rating": 4.8,
+  "reviews": 2900,
+  "website": null
+ },
+ "tickets": [
+  {
+   "source": "AXS",
+   "link": "https://www.axs.com/uk/events/1454235",
+   "official": false
+  },
+  {
+   "source": "Chicago Theater",
+   "link": "https://www.chicago-theater.com/shows/civic-opera-house/joffrey-ballet-the-nutcracker/tickets/seating?performance_id=6743733&performance_time=2026-12-26T14:00:00+00:00",
+   "official": false
+  }
+ ],
+ "tickets_hidden": [
+  {
+   "source": "XNow",
+   "official": false
+  }
+ ]
+}

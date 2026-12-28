@@ -1,0 +1,122 @@
+{
+ "events": [
+  {
+   "pos": 1,
+   "id": "/g/11z23vqn96",
+   "title": "Joffrey Ballet: The Nutcracker",
+   "when": "Dec 26, 2:00 PM",
+   "start": "Tomorrow",
+   "venue": "Lyric Opera of Chicago",
+   "place": [
+    "Lyric Opera of Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 2,
+   "id": "/g/11p32w9wp7",
+   "title": "Bubble Wonderland",
+   "when": "Dec 26, 6:00 PM",
+   "start": "Tomorrow",
+   "venue": "Copernicus Center",
+   "place": [
+    "Copernicus Center",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 3,
+   "id": "/g/11_0lwxfxr",
+   "title": "Navy Pier Fireworks",
+   "when": "Dec 26, 8:00 PM",
+   "start": "Tomorrow",
+   "venue": "Navy Pier",
+   "place": [
+    "Navy Pier",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 4,
+   "id": "/g/11zzbgpgrs",
+   "title": "ZooLights Presented by Invesco and ComEd",
+   "when": "Dec 26, 4:30 PM",
+   "start": "Tomorrow",
+   "venue": "Lincoln Park Zoo",
+   "place": [
+    "Lincoln Park Zoo",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 5,
+   "id": "/g/11zcxy_wq8",
+   "title": "The Sound of Music",
+   "when": "Dec 26, 7:30 PM",
+   "start": "Tomorrow",
+   "venue": "Cadillac Palace Theatre",
+   "place": [
+    "Cadillac Palace Theatre",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 6,
+   "id": "/g/11zd324mx9",
+   "title": "A Midsummer Night's Dream",
+   "when": "Dec 26, 2:00 PM",
+   "start": "Tomorrow",
+   "venue": "Chicago Shakespeare Theater",
+   "place": [
+    "Chicago Shakespeare Theater",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 7,
+   "id": "/g/11p32fzl7d",
+   "title": "Le Bal D'Hiver w/Rutshelle Guillaume, DJ Stakz, & JoSoundtrack",
+   "when": "Dec 26, 9:00 PM",
+   "start": "Tomorrow",
+   "venue": "Seven Star Venue",
+   "place": [
+    "Seven Star Venue",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 8,
+   "id": "/g/11nqyghdcp",
+   "title": "MX.PR.DR Saturdays 📍Las Fuentes",
+   "when": "Dec 26, 9:00 PM",
+   "start": "Tomorrow",
+   "venue": "Las Fuentes",
+   "place": [
+    "Las Fuentes",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 9,
+   "id": "/g/11zyg78ycf",
+   "title": "The Second City's: Pandemonium, Please Hold",
+   "when": "Dec 25, 10:00 PM",
+   "start": "Today",
+   "venue": "The Second City",
+   "place": [
+    "The Second City",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  }
+ ],
+ "location": "North Side, Richmond, VA"
+}

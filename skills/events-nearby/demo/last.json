@@ -1,0 +1,339 @@
+{
+ "city": "Chicago",
+ "when": "week",
+ "windows": [
+  "today",
+  "weekend",
+  "next-week"
+ ],
+ "per_window": {
+  "today": 7,
+  "weekend": 9,
+  "next-week": 8
+ },
+ "searched_at": "2026-12-25T12:57:23.055258+00:00",
+ "events": [
+  {
+   "pos": 5,
+   "id": "/g/11p2dnyvn4",
+   "title": "Christmas",
+   "when": "Dec 25, 11:00 AM",
+   "start": "Today",
+   "venue": "O'Shaughnessy's Public House",
+   "place": [
+    "O'Shaughnessy's Public House",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "today"
+  },
+  {
+   "pos": 4,
+   "id": "/g/11_0xhxw54",
+   "title": "Christmas Day Celebration",
+   "when": "Dec 25, 2:00 PM",
+   "start": "Today",
+   "venue": "Artango Bar & Steakhouse",
+   "place": [
+    "Artango Bar & Steakhouse",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "today"
+  },
+  {
+   "pos": 1,
+   "id": "/g/11p32w1x1j",
+   "title": "Bubble Wonderland",
+   "when": "Dec 25, 6:00 PM",
+   "start": "Today",
+   "venue": "Copernicus Center",
+   "place": [
+    "Copernicus Center",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "today"
+  },
+  {
+   "pos": 2,
+   "id": "/g/11p380lxj0",
+   "title": "\"Nativity in Black\"",
+   "when": "Dec 25, 7:30 PM",
+   "start": "Today",
+   "venue": "ETA Creative Arts Foundation",
+   "place": [
+    "ETA Creative Arts Foundation",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "today"
+  },
+  {
+   "pos": 7,
+   "id": "/g/11_07n747b",
+   "title": "Candle Making at Color Cocktail Factory, Chicago",
+   "when": "Dec 25, 7:30 PM",
+   "start": "Today",
+   "venue": "Color Cocktail Factory Pottery, Date Nights & Art Classes in Chicago",
+   "place": [
+    "Color Cocktail Factory Pottery, Date Nights & Art Classes in Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "today"
+  },
+  {
+   "pos": 6,
+   "id": "/g/11_1zs3rm3",
+   "title": "Slay Belles",
+   "when": "Dec 25, 8:00 PM",
+   "start": "Today",
+   "venue": "Hamburger Mary's - Chicago",
+   "place": [
+    "Hamburger Mary's - Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "today"
+  },
+  {
+   "pos": 3,
+   "id": "/g/11zyg78ycf",
+   "title": "The Second City's: Pandemonium, Please Hold",
+   "when": "Dec 25, 10:00 PM",
+   "start": "Today",
+   "venue": "The Second City",
+   "place": [
+    "The Second City",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "today"
+  },
+  {
+   "pos": 1,
+   "id": "/g/11z23vqn96",
+   "title": "Joffrey Ballet: The Nutcracker",
+   "when": "Dec 26, 2:00 PM",
+   "start": "Tomorrow",
+   "venue": "Lyric Opera of Chicago",
+   "place": [
+    "Lyric Opera of Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "weekend"
+  },
+  {
+   "pos": 6,
+   "id": "/g/11zd324mx9",
+   "title": "A Midsummer Night's Dream",
+   "when": "Dec 26, 2:00 PM",
+   "start": "Tomorrow",
+   "venue": "Chicago Shakespeare Theater",
+   "place": [
+    "Chicago Shakespeare Theater",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "weekend"
+  },
+  {
+   "pos": 4,
+   "id": "/g/11zzbgpgrs",
+   "title": "ZooLights Presented by Invesco and ComEd",
+   "when": "Dec 26, 4:30 PM",
+   "start": "Tomorrow",
+   "venue": "Lincoln Park Zoo",
+   "place": [
+    "Lincoln Park Zoo",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "weekend"
+  },
+  {
+   "pos": 2,
+   "id": "/g/11p32w9wp7",
+   "title": "Bubble Wonderland",
+   "when": "Dec 26, 6:00 PM",
+   "start": "Tomorrow",
+   "venue": "Copernicus Center",
+   "place": [
+    "Copernicus Center",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "weekend"
+  },
+  {
+   "pos": 5,
+   "id": "/g/11zcxy_wq8",
+   "title": "The Sound of Music",
+   "when": "Dec 26, 7:30 PM",
+   "start": "Tomorrow",
+   "venue": "Cadillac Palace Theatre",
+   "place": [
+    "Cadillac Palace Theatre",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "weekend"
+  },
+  {
+   "pos": 3,
+   "id": "/g/11_0lwxfxr",
+   "title": "Navy Pier Fireworks",
+   "when": "Dec 26, 8:00 PM",
+   "start": "Tomorrow",
+   "venue": "Navy Pier",
+   "place": [
+    "Navy Pier",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "weekend"
+  },
+  {
+   "pos": 7,
+   "id": "/g/11p32fzl7d",
+   "title": "Le Bal D'Hiver w/Rutshelle Guillaume, DJ Stakz, & JoSoundtrack",
+   "when": "Dec 26, 9:00 PM",
+   "start": "Tomorrow",
+   "venue": "Seven Star Venue",
+   "place": [
+    "Seven Star Venue",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "weekend"
+  },
+  {
+   "pos": 8,
+   "id": "/g/11nqyghdcp",
+   "title": "MX.PR.DR Saturdays 📍Las Fuentes",
+   "when": "Dec 26, 9:00 PM",
+   "start": "Tomorrow",
+   "venue": "Las Fuentes",
+   "place": [
+    "Las Fuentes",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "weekend"
+  },
+  {
+   "pos": 2,
+   "id": "/g/11_08swzpw",
+   "title": "Wintrust Winter WonderFest",
+   "when": "Dec 28, 10:00 AM",
+   "start": "Mon, Dec 28",
+   "venue": "Navy Pier",
+   "place": [
+    "Navy Pier",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "next-week"
+  },
+  {
+   "pos": 3,
+   "id": "/g/11_1xvd4yz",
+   "title": "Best of the Second City",
+   "when": "Dec 28, 7:00 PM",
+   "start": "Mon, Dec 28",
+   "venue": "The Second City",
+   "place": [
+    "The Second City",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "next-week"
+  },
+  {
+   "pos": 1,
+   "id": "/g/11zgslrc6h",
+   "title": "A Drunk Christmas Carol",
+   "when": "Dec 28, 9:00 PM",
+   "start": "Mon, Dec 28",
+   "venue": "The Lion Theater in Chicago",
+   "place": [
+    "The Lion Theater in Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "next-week"
+  },
+  {
+   "pos": 8,
+   "id": "/g/11p2t_z7f_",
+   "title": "A NIGHT OF GOOD FORTUNE",
+   "when": "Dec 31, 7:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "Avli on The Park",
+   "place": [
+    "Avli on The Park",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "next-week"
+  },
+  {
+   "pos": 7,
+   "id": "/g/11_08w29s1",
+   "title": "New Year's Eve at The Bassment",
+   "when": "Dec 31, 8:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "The Bassment - Chicago",
+   "place": [
+    "The Bassment - Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "next-week"
+  },
+  {
+   "pos": 4,
+   "id": "/g/11_0w9bzjf",
+   "title": "NYE Party 2026",
+   "when": "Dec 31, 9:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "Electric Shuffle Chicago",
+   "place": [
+    "Electric Shuffle Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "next-week"
+  },
+  {
+   "pos": 5,
+   "id": "/g/11p79_66vg",
+   "title": "VIP for 4 - NYE @ Raised!",
+   "when": "Dec 31, 9:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "RAISED | An Urban Rooftop Bar",
+   "place": [
+    "RAISED | An Urban Rooftop Bar",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "next-week"
+  },
+  {
+   "pos": 6,
+   "id": "/g/11p2tmrsz5",
+   "title": "Isaac with Flare, Hashtom",
+   "when": "Dec 31, 9:00 PM",
+   "start": "Thu, Dec 31",
+   "venue": "LOFT 22",
+   "place": [
+    "LOFT 22",
+    "Chicago, IL"
+   ],
+   "token": "demo",
+   "window": "next-week"
+  }
+ ]
+}

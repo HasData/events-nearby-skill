@@ -1,0 +1,135 @@
+{
+ "events": [
+  {
+   "pos": 1,
+   "id": "/g/11_0v2phr2",
+   "title": "Latin Perspective : The Danny G Felix Trio and Special Guests",
+   "when": "Dec 26, 6:30 PM",
+   "start": "Tomorrow",
+   "venue": "Le Piano",
+   "place": [
+    "Le Piano",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 2,
+   "id": "/g/11p2k1p_sr",
+   "title": "Bosman Twins Quintet",
+   "when": "Dec 26, 7:30 PM",
+   "start": "Tomorrow",
+   "venue": "Winter's Jazz Club",
+   "place": [
+    "Winter's Jazz Club",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 3,
+   "id": "/g/11z23vqn96",
+   "title": "Joffrey Ballet: The Nutcracker",
+   "when": "Dec 26, 2:00 PM",
+   "start": "Tomorrow",
+   "venue": "Lyric Opera of Chicago",
+   "place": [
+    "Lyric Opera of Chicago",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 4,
+   "id": "/g/11z_05s6w3",
+   "title": "CUMBIA CATEDRAL: HOLIDAY EDITION",
+   "when": "Dec 26, 7:00 PM",
+   "start": "Tomorrow",
+   "venue": "Epiphany Center for the Arts",
+   "place": [
+    "Epiphany Center for the Arts",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 5,
+   "id": "/g/11nvg8fng_",
+   "title": "Righteous Rooster",
+   "when": "Dec 26, 11:59 PM",
+   "start": "Tomorrow",
+   "venue": "The Green Mill",
+   "place": [
+    "The Green Mill",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 6,
+   "id": "/g/11_1p2j2yq",
+   "title": "Wintrust Winter WonderFest at Navy Pier",
+   "when": "Dec 27, 10:00 AM",
+   "start": "Sun, Dec 27",
+   "venue": "Navy Pier",
+   "place": [
+    "Navy Pier",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 7,
+   "id": "/g/11zhb9dffr",
+   "title": "Salute To Vienna New Year's Concert",
+   "when": "Dec 27, 2:30 PM",
+   "start": "Sun, Dec 27",
+   "venue": "Chicago Symphony",
+   "place": [
+    "Chicago Symphony",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 8,
+   "id": "/g/11ytgyg29v",
+   "title": "Mike Wheeler Blues Band/Nicholas Alexander Blues Band",
+   "when": "Dec 26, 7:00 PM",
+   "start": "Tomorrow",
+   "venue": "Kingston Mines",
+   "place": [
+    "Kingston Mines",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 9,
+   "id": "/g/11p32fzl7d",
+   "title": "Le Bal D'Hiver w/Rutshelle Guillaume, DJ Stakz, & JoSoundtrack",
+   "when": "Dec 26, 9:00 PM",
+   "start": "Tomorrow",
+   "venue": "Seven Star Venue",
+   "place": [
+    "Seven Star Venue",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  },
+  {
+   "pos": 10,
+   "id": "/g/11zgytmbqy",
+   "title": "A Christmas Carol",
+   "when": "Dec 26, 7:30 PM",
+   "start": "Tomorrow",
+   "venue": "Goodman Theatre",
+   "place": [
+    "Goodman Theatre",
+    "Chicago, IL"
+   ],
+   "token": "demo"
+  }
+ ],
+ "location": "80910, Colorado Springs, CO"
+}
