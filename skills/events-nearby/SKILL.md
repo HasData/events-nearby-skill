@@ -24,7 +24,7 @@ Use `python3` (on Windows, `python`).
      narrower topics ("comedy", "family") often get web pages instead, and the engine says so.
    - `--gl gb --hl en` searches Google UK. `--json` gives everything as JSON. `--demo` replays a real recorded list
      (Chicago, December 25, 2026) with no key.
-3. If the engine says `HASDATA_API_KEY` is not set, tell the user to get a key at https://app.hasdata.com (free plan:
+3. If the engine says `HASDATA_API_KEY` is not set, tell the user to get a key at https://app.hasdata.com/sign-up (free plan:
    1,000 credits a month, no card) and set it in their shell, and offer `--demo` meanwhile. Never ask for the key in
    the chat, never print it, never write it to a file.
 4. Show the list as printed. Offer `event-details` for one event, `event-calendar` for the ones they like, and
